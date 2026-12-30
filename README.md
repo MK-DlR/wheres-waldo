@@ -136,7 +136,7 @@ To get a local copy up and running, follow these steps.
    ```sh
    node --watch app.js
    ```
-   Frontend (from `/frontend`):
+   Frontend (from `/frontend`, in a separate terminal):
    ```sh
    npm run dev
    ```
